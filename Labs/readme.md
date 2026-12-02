@@ -18,7 +18,7 @@
 [实验5：连续内存分配（10%）](/Labs/lab5-memory_allocation/readme.md)
 
 
-[实验6：（12%）]()
+[实验6：分页内存管理与虚拟内存（12%）](/Labs/lab6-virtual_memory/readme.md)
 
 
 [实验7：（14%）]()
