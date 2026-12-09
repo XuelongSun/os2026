@@ -21,8 +21,8 @@
 [实验6：分页内存管理与虚拟内存（12%）](/Labs/lab6-virtual_memory/readme.md)
 
 
-[实验7：（14%）]()
+[实验7：基于索引节点的文件系统（14%）](/Labs/lab7-file_system/readme.md)
 
 
-[实验8：（16%）]()
+[实验8：系统整合（16%）](/Labs/lab8-integration/readme.md)
 
